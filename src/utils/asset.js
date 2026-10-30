@@ -1,8 +1,9 @@
 /**
  * Resolves static asset paths relative to the configured Vite BASE_URL.
- * Ensures images resolve correctly on GitHub Pages (/inspiral/) and local dev (/).
+ * Works seamlessly whether hosted on root (/), subpath (/inspiral/), or relative (./)
+ * across local dev, preview, Whogohost (cPanel), and GitHub Pages.
  */
-export function path {
+export function asset(path) {
    if (!path) return '';
    if (path.startsWith('http://') || path.startsWith('https://') || path.startsWith('data:')) {
       return path;

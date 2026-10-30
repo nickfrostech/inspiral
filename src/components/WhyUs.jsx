@@ -1,5 +1,6 @@
 import { motion } from 'motion/react';
 import { triggerFloralBurst } from '../utils/floweringBurst';
+import { asset } from '../utils/asset';
 
 const WHY_US_FEATURES = [
    {
@@ -7,7 +8,7 @@ const WHY_US_FEATURES = [
       title: 'ELIMINATE GATECRASHERS',
       description:
          'Unique QR codes for every guest. No code, no entry. Take back control of your exclusive events.',
-      image: '/whyus-couple.jpg',
+      image: asset('/whyus-couple.jpg'),
       alt: 'Exclusive Guest Attendance by Inspiral Events',
    },
    {
@@ -15,7 +16,7 @@ const WHY_US_FEATURES = [
       title: 'WHATSAPP & SMS INVITES',
       description:
          "Send beautiful branded invitations directly to guests' phones.",
-      image: '/whyus-invite.jpg',
+      image: asset('/whyus-invite.jpg'),
       alt: 'Luxury Digital Mobile Invitation by Inspiral Events',
    },
    {
@@ -23,7 +24,7 @@ const WHY_US_FEATURES = [
       title: 'SEAMLESS GUEST CHECK-IN',
       description:
          'Instant digital scan and verification. Zero lines, zero friction.',
-      image: '/whyus-checkin.jpg',
+      image: asset('/whyus-checkin.jpg'),
       alt: 'VIP Reception and Instant QR Verification by Inspiral Events',
    },
    {
@@ -31,7 +32,7 @@ const WHY_US_FEATURES = [
       title: 'TAKE CONTROL',
       description:
          "Know exactly who's arrived, who hasn't, and manage multiple passes per guest effortlessly.",
-      image: '/whyus-control.jpg',
+      image: asset('/whyus-control.jpg'),
       alt: 'Event Attendance Analytics and Coordinator Control by Inspiral Events',
    },
 ];
@@ -230,7 +231,7 @@ function WeddingRingPortal({ side = 'left' }) {
          title="Wedding Band Portal — Signifying Celebration & Union"
       >
          <img
-            src={isLeft ? '/ring-left-filled.png' : '/ring-right-filled.png'}
+            src={asset(isLeft ? '/ring-left-filled.png' : '/ring-right-filled.png')}
             alt="Luxury Diamond Wedding Ring Portal"
             className="h-full w-auto object-contain pointer-events-none select-none"
          />
